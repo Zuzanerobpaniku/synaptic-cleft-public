@@ -1,0 +1,73 @@
+<!doctype html><html lang="sk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Synaptická proximita</title><style>body{margin:0;background:#000;color:#ddd;font:14px system-ui}main{max-width:1800px;margin:auto}canvas{display:block;width:100%;height:clamp(360px,72vh,810px);background:#000}button{padding:7px 12px;margin:4px;background:#171717;color:#eee;border:1px solid #555;border-radius:4px}button[aria-pressed=true]{border-color:#ddd}label{display:flex;align-items:center;gap:8px}input[type=range]{flex:1;accent-color:#b39791}pre{white-space:pre-wrap;font-size:11px}details{padding:8px}section{padding:8px 12px}#tools{display:flex;flex-wrap:wrap}</style><style>
+#pair-axis {
+    position:relative;
+    height:76px;
+    margin:20px 24px 4px;
+    touch-action:none;
+}
+#axis-line {
+    position:absolute;
+    top:38px;
+    left:0;
+    right:0;
+    height:1px;
+    background:#555;
+}
+#axis-center {
+    position:absolute;
+    left:50%;
+    top:24px;
+    height:28px;
+    border-left:1px dashed #666;
+}
+.pair-point {
+    position:absolute;
+    top:38px;
+    width:24px;
+    height:24px;
+    border-radius:50%;
+    transform:translate(-50%,-50%);
+    display:grid;
+    place-items:center;
+    font-size:11px;
+    color:#111;
+    background:#b39791;
+    pointer-events:none;
+}
+#point-a {left:4%}
+#point-b {left:96%}
+#pair-distance {
+    position:absolute;
+    opacity:0;
+    width:100%;
+    height:100%;
+    margin:0;
+    cursor:ew-resize;
+}
+#legacy-controls, details {
+    display:none !important;
+}
+.pair-help {
+    text-align:center;
+    color:#888;
+    font-size:12px;
+}
+section {
+    text-align:center;
+}
+</style><main><canvas id="view" aria-label="Generatívna neurónová sieť"></canvas><section><button id="auto">Autonómny režim</button><button id="manual">Manuálny režim</button><div id="pair-axis">
+    <div id="axis-line"></div>
+    <div id="axis-center"></div>
+    <div id="point-a" class="pair-point">A</div>
+    <div id="point-b" class="pair-point">B</div>
+    <input id="pair-distance" type="range"
+        min="0" max="0.499" step="0.001"
+        value="0.04" aria-label="Blizkost">
+</div>
+<div id="legacy-controls" hidden>
+    <input type="range" min="0" max="1" step="0.001" value=".04">
+    <input type="range" min="0" max="1" step="0.001" value=".96">
+    <input type="checkbox" checked>
+    <input type="checkbox" checked>
+</div>
+<p class="pair-help">Približuj body k sebe alebo ich vzďaľuj.</p></section><details><summary>Diagnostika</summary><div id="tools"><button id="fit">Celá geometria</button><button id="original">Referenčný rám</button><button id="pause">Pozastaviť</button><button id="reset">Čas 0</button></div><pre id="status">Načítavam…</pre></details></main><script src="growth.js" defer></script><script src="signals.js" defer></script><script src="interaction.js" defer></script><script src="render.js" defer></script></html>

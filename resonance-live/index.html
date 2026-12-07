@@ -1,0 +1,35 @@
+<!doctype html><html lang="sk"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Synaptická rezonancia</title><style>body{margin:0;background:#000;color:#ddd;font:14px system-ui}main{max-width:1600px;margin:auto;text-align:center}canvas{width:100%;aspect-ratio:1280/1080;max-height:72vh;display:block}button{background:#151515;color:#ddd;border:1px solid #555;padding:10px;margin:3px;touch-action:none}button[aria-pressed=true]{background:#555;color:white}#pads{display:grid;grid-template-columns:repeat(8,1fr);gap:3px}#knobs{display:flex;flex-wrap:wrap;justify-content:center}label{display:grid;padding:8px;font-size:12px}#status{color:#999} @media(max-width:600px){#pads{grid-template-columns:repeat(4,1fr)}}</style><style>
+#status {
+    font-size:11px;
+    color:#666;
+}
+button {
+    border-radius:4px;
+    transition:background .15s;
+}
+#keys {
+    display:grid;
+    grid-template-columns:repeat(8,1fr);
+    gap:4px;
+    max-width:900px;
+    margin:24px auto;
+}
+#keys button {
+    min-height:65px;
+}
+#pads {
+    max-width:1100px;
+    margin:20px auto;
+}
+#knobs {
+    margin:24px auto;
+}
+input[type=range] {
+    accent-color:#b39791;
+}
+@media(max-width:600px){
+    #keys {
+        grid-template-columns:repeat(4,1fr);
+    }
+}
+</style><main><canvas id="view"></canvas><button id="auto">Autonómny režim</button><button id="manual">Manuálny režim</button><button id="sound">Zapnúť zvuk</button><div id="keys"></div><div id="pads"></div><div id="knobs"></div><p id="status">Načítavam…</p></main><script src="render.js" defer></script></html>

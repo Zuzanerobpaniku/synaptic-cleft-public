@@ -1,0 +1,16 @@
+{
+  "growth_ready_by_level": [
+    0,
+    0,
+    20,
+    45,
+    85,
+    120,
+    212,
+    323,
+    416
+  ],
+  "contacts": 416,
+  "geometry_unchanged": true,
+  "shader_runtime_tested": false
+}

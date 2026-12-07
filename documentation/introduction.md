@@ -1,0 +1,21 @@
+## SYNAPTICKÁ ŠTRBINA
+
+*Priestor medzi neurónmi ako metafora ľudskej vzdialenosti*
+
+**Interaktívny audiovizuálny triptych**
+
+Dielo skúma prenos informácií ako komplexný proces vznikajúci na rozhraní biológie, technológie a medziľudských vzťahov. Východiskom je synaptická štrbina, čo je veľmi malý priestor medzi dvoma nervovými bunkami (neurónmi), cez ktorý si tieto bunky odovzdávajú informácie pomocou chemických látok (Kandel et al., 2021). Tento biologický mechanizmus slúži ako inšpirácia a stáva sa centrálnou metaforou celého diela: priestor, ktorý dva systémy oddeľuje, môže zároveň predstavovať podmienku ich vzájomného spojenia. Dielo tak skúma komunikáciu ako dynamický proces neustáleho približovania a vzďaľovania sa, v ktorom spojenie nemusí byť trvalé ani samozrejmé. Dielo nesmeruje k predstave absolútneho spojenia alebo dokonalej synchronizácie. Naopak, zdôrazňuje, že rozdielnosť, vzdialenosť a časový nesúlad môžu byť prirodzenou súčasťou komunikácie.
+
+Prvá časť s názvom *SYNAPTICKÁ PROXIMITA* skúma komunikáciu z perspektívy medziľudských vzťahov prostredníctvom otázky: *„Možno sa nachádzať v bezprostrednej blízkosti druhého človeka, a napriek tomu zostať odpojený?“* Fyzická blízkosť nemusí nutne znamenať prenos informácií medzi neurónmi (Kandel et al., 2021). Podobne existencia komunikačného kanála ešte nezaručuje vzájomné pochopenie. Komunikácia nie je iba prenos informácie, ale aj schopnosť jednotlivých systémov prijímať, spracúvať a interpretovať informácie (Watzlawick et al., 1967).
+
+*SYNAPTICKÁ REZONANCIA* skúma princípy neurónových oscilácií a fázových vzťahov, ktoré zohrávajú významnú úlohu v časovej organizácii aktivity nervových sústav (Fries, 2005; Buzsáki, 2006). Tu sa vynára druhá otázka, či je vzájomné porozumenie výsledkom synchronizácie, alebo môže skutočná komunikácia existovať práve vďaka rozdielnosti našich rytmov. Hlavnú úlohu tu hrá frekvencia, rytmus, oscilácia a synchronizácia ako princípy, prostredníctvom ktorých sa jednotlivé systémy môžu vzájomne ovplyvňovať.
+
+*SYNAPTICKÁ ARCHITEKTÚRA* predstavuje prechod od generatívnych interpretácií neurónovej komunikácie k jej skutočnému anatomickému základu. *Ak dokážeme zmapovať architektúru nervového systému, znamená to, že rozumieme aj komunikácii, ktorá sa v ňom odohráva?* V biologickom kontexte môže anatomická štruktúra umožňovať prenos signálu, ale jeho konkrétny priebeh závisí od dynamických vlastností systému (Sporns, 2011; Fries, 2015). Dielo tak upozorňuje na hranice poznania, ktoré možno získať prostredníctvom digitálnej rekonštrukcie biologickej štruktúry.
+
+Aktivačným prvkom prvých dvoch inštalácií je návštevník, ktorý nie je iba pasívnym pozorovateľom digitálnej reprezentácie. Prostredníctvom rôznych rozhraní môže vstúpiť do procesov, ktoré ovplyvňujú výslednú podobu diela. Pohybom v priestore iniciuje transformácie neurónových štruktúr, prostredníctvom MIDI kontroléra môže modulovať rytmické štruktúry, frekvencie a zvukové výstupy. Vzniká tak vzťah medzi ľudským zámerom a technologickou odozvou, v ktorom je výsledná vizuálna podoba produktom súčinnosti viacerých prvkov systému. Takéto chápanie interaktívneho umeleckého diela nadväzuje na princípy kybernetického umenia a technologicky sprostredkovanej spätnej väzby (Ascott, 1966; Rokeby, 1995).
+
+Dôležité je rozlišovať medzi vedeckým poznaním a umeleckou interpretáciou. Zatiaľ čo prvé dve časti pracujú s generatívnymi digitálnymi systémami inšpirovanými princípmi nervovej komunikácie, tretia využíva rekonštruované biologické dáta. Ani v jednom prípade však nejde o snahu vytvoriť úplnú simuláciu fungovania nervovej sústavy. Biologické procesy sú transformované do autorského audiovizuálneho jazyka, ktorý umožňuje skúmať ich štrukturálne, dynamické a filozofické súvislosti. Cieľom je vytvoriť priestor, v ktorom sa biologické princípy stretávajú s otázkami ľudskej skúsenosti, technologického sprostredkovania a hraníc vzájomného poznania.
+
+**Synaptická štrbina napokon nepredstavuje iba mikroskopický priestor medzi neurónmi, ale aj hranicu medzi blízkosťou a vzdialenosťou, synchronizáciou a nesúladom, informáciou a významom.**
+
+*Priestor, ktorý nás oddeľuje, no zároveň vytvára podmienky na vznik spojenia.*

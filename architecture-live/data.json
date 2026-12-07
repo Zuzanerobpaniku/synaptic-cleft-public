@@ -1,0 +1,1 @@
+{"gpu_neurons2": [606, 2048, 4], "all_neuron_distances_top": [606, 2048, 4], "neuron_activation_times_top": [3, 67, 4], "neuron_radii_top": [303, 2048, 4], "neuron_tangents_top": [606, 2048, 4], "neuron_soma_top": [1, 67, 4], "gpu_synapses_data": [399, 64, 4], "synapse_branch_data": [200, 64, 4]}
